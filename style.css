@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+}
+
+header{
+    background:#3e2723;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 8%;
+    gap:40px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    margin-bottom:20px;
+    color:#555;
+}
+
+button{
+    background:#6f4e37;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.hero img{
+    width:450px;
+    max-width:100%;
+    border-radius:10px;
+}
+
+.services{
+    display:flex;
+    gap:20px;
+    padding:50px 8%;
+}
+
+.card{
+    flex:1;
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+/* ---------- Responsive Design ---------- */
+
+@media (max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+/* nav{
+    flex-direction:column;
+    align-items:center;
+} */
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+.services{
+    flex-direction:column;
+}
+
+button{
+    width:100%;
+}
+
+.review-container{
+    flex-direction:column;
+}
+
+.review-card{
+    width:100%;
+}
+
+}
+.reviews{
+    padding:60px 8%;
+    text-align:center;
+    background:#f4ede6;
+}
+
+.reviews h2{
+    margin-bottom:35px;
+}
+
+.review-container{
+    display:flex;
+    gap:20px;
+}
+
+.review-card{
+    flex:1;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.review-card h3{
+    margin-bottom:10px;
+}
+
+.contact{
+    padding:60px 8%;
+    background:#3e2723;
+    color:white;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+.contact button{
+    margin-top:20px;
+    background:white;
+    color:#3e2723;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
